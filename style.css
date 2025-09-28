@@ -1,0 +1,117 @@
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-top: 40px;
+      margin: 0;
+    }
+
+    .calculator {
+      background: #2f2f46;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+      width: 360px;
+      transition: 0.3s;
+    }
+
+    .display {
+      background: #1e1e2f;
+      padding: 20px;
+      font-size: 2.2em;
+      text-align: right;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+      color: #00e0ff;
+      word-wrap: break-word;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    button {
+      font-size: 1.3em;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    /* === Button Styles === */
+    button.number {
+      background: #4b4b70;
+      color: #fff;
+    }
+
+    button.operator {
+      background: #ff5722;
+      color: white;
+    }
+
+    button.equal {
+      background: #009688;
+      color: white;
+      grid-column: span 2;
+    }
+
+    button.clear {
+      background: #e53935;
+      color: white;
+    }
+
+    button.delete {
+      background: #607d8b;
+      color: white;
+    }
+
+    /* === History Styles === */
+    .history {
+      margin-top: 25px;
+      max-height: 150px;
+      overflow-y: auto;
+      border-top: 1px solid #555;
+      padding-top: 10px;
+    }
+
+    .history h4 {
+      margin: 0 0 10px 0;
+      color: #ccc;
+      font-size: 1em;
+      text-align: center;
+    }
+
+    .history-entry {
+      font-size: 0.95em;
+      color: #aaa;
+      padding: 5px 0;
+      border-bottom: 1px dashed #555;
+    }
+
+    .history-entry:last-child {
+      border-bottom: none;
+    }
+
+    /* === Scrollbar === */
+    .history::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .history::-webkit-scrollbar-thumb {
+      background-color: #555;
+      border-radius: 4px;
+    }
